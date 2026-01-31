@@ -19,10 +19,12 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   title: "Crosshaven Partners",
   description: "A research-driven private equity firm connecting emerging markets to global capital.",
-  generator: "v0.app",
   icons: {
-    icon: "/crosshaven-icon.svg",
-    apple: "/crosshaven-icon.svg",
+    icon: [
+      { url: "/crosshaven-icon.svg", type: "image/svg+xml" },
+      { url: "/images/logo.png", type: "image/png" },
+    ],
+    apple: "/images/logo.png",
   },
 }
 
